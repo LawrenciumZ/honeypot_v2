@@ -6,5 +6,6 @@ honeypot_v2/
 ├── README.md
 └── docs/
     ├── threat-model.md
-    └── aws-setup.md	
+    ├── aws-setup.md
+    └── troubleshooting.md
 ```
